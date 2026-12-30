@@ -1,8 +1,8 @@
-![CK Laboratories. Build it. Test it. Write down what went wrong.](banner.png)
+![CK Laboratories. Build, test, break, repeat.](banner.png)
 
 ## Hi, I'm Caleb
 
-Engineer, maker, explorer. I build things, test them until something breaks, and share what I learned along the way.
+Engineer, maker, explorer. Build, test, break, repeat.
 
 ## Now showing: Mini TV Tape Station
 
@@ -11,6 +11,6 @@ Engineer, maker, explorer. I build things, test them until something breaks, and
 A 3D-printed dock and a retro app that put your own videos on the tapes for a toy TV you can hold in your hand. It runs on a Raspberry Pi Pico 2 W and five wires.
 
 - [Build your own](https://github.com/ck-laboratories/mini-tv-tape-station/blob/main/docs/build-guide.md)
-- [See what went wrong](https://github.com/ck-laboratories/mini-tv-tape-station/blob/main/docs/what-went-wrong.md)
+- [Dead ends and fixes](https://github.com/ck-laboratories/mini-tv-tape-station/blob/main/docs/what-went-wrong.md)
 
 More experiments are on the way.
